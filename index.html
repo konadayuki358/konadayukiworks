@@ -195,6 +195,19 @@
       backdrop-filter:blur(8px);
     }
 
+    .sort-controls{
+      display:flex;
+      align-items:center;
+      gap:8px;
+      padding:4px 0 6px;
+    }
+
+    .sort-label{
+      color:var(--text);
+      font-size:13px;
+      font-weight:700;
+    }
+
     .filter-scroll{
       display:flex;
 
@@ -647,7 +660,7 @@
 
     <section
       class="filters"
-      aria-label="カテゴリで絞り込み"
+      aria-label="カテゴリで絞り込み・並べ替え"
     >
 
       <div class="filter-scroll">
@@ -716,6 +729,12 @@
           ツール
         </button>
 
+      </div>
+
+      <div class="sort-controls" role="group" aria-labelledby="sort-label">
+        <span class="sort-label" id="sort-label">並べ替え</span>
+        <button class="filter-btn active" data-sort="newest" type="button" aria-pressed="true">新作順</button>
+        <button class="filter-btn" data-sort="oldest" type="button" aria-pressed="false">古い順</button>
       </div>
 
     </section>
@@ -839,238 +858,14 @@
       </a>
 
 
-      <!-- マイクラデータパック -->
+      <!-- ゆるっと2048 -->
       <a
-        href="https://konadayuki358.github.io/minecraft-datapacks/"
+        href="https://konadayuki358.github.io/yurutto2048/"
         target="_blank"
         rel="noopener noreferrer"
         class="card"
-        data-category="配布"
-        aria-label="マイクラデータパック配布ページを開く"
-      >
-
-        <div class="card-top">
-
-          <div
-            class="app-icon accent-green"
-            aria-hidden="true"
-          >
-            ⛏️
-          </div>
-
-          <div class="badges">
-
-            <span class="badge main">
-              配布
-            </span>
-
-            <span class="badge">
-              マイクラ
-            </span>
-
-          </div>
-
-        </div>
-
-        <h2 class="name">
-          マイクラデータパック配布ページ
-        </h2>
-
-        <p class="desc">
-          Minecraft Java Edition用のデータパックを配布しているページ。
-        </p>
-
-        <div class="card-foot">
-
-          <span>
-            データ配布
-          </span>
-
-          <span class="open">
-            開く ↗
-          </span>
-
-        </div>
-
-      </a>
-
-
-      <!-- 岩砕き -->
-      <a
-        href="https://konadayuki358.github.io/iwakudaki/game.html"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="card"
-        data-category="クリック"
-        aria-label="岩砕きを開く"
-      >
-
-        <div class="card-top">
-
-          <div
-            class="app-icon accent-orange"
-            aria-hidden="true"
-          >
-            🪨
-          </div>
-
-          <div class="badges">
-
-            <span class="badge main">
-              クリック
-            </span>
-
-            <span class="badge">
-              爽快
-            </span>
-
-          </div>
-
-        </div>
-
-        <h2 class="name">
-          岩砕き
-        </h2>
-
-        <p class="desc">
-          クリックで岩を砕くシンプル快感ゲーム。テンポよく遊べる作品。
-        </p>
-
-        <div class="card-foot">
-
-          <span>
-            すぐ遊べる
-          </span>
-
-          <span class="open">
-            開く ↗
-          </span>
-
-        </div>
-
-      </a>
-
-
-      <!-- Void Punch RPG -->
-      <a
-        href="https://konadayuki358.github.io/VoidPunchRPG/"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="card"
-        data-category="RPG"
-        aria-label="Void Punch RPGを開く"
-      >
-
-        <div class="card-top">
-
-          <div
-            class="app-icon accent-purple"
-            aria-hidden="true"
-          >
-            👊
-          </div>
-
-          <div class="badges">
-
-            <span class="badge main">
-              RPG
-            </span>
-
-            <span class="badge">
-              テキスト
-            </span>
-
-          </div>
-
-        </div>
-
-        <h2 class="name">
-          Void Punch RPG
-        </h2>
-
-        <p class="desc">
-          圧倒的な強さで虚無を体験するテキストRPG。最強主人公で突き進める。
-        </p>
-
-        <div class="card-foot">
-
-          <span>
-            虚無RPG
-          </span>
-
-          <span class="open">
-            開く ↗
-          </span>
-
-        </div>
-
-      </a>
-
-
-      <!-- Time Marimo -->
-      <a
-        href="https://konadayuki358.github.io/time-marimo/"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="card"
-        data-category="育成"
-        aria-label="Time Marimoを開く"
-      >
-
-        <div class="card-top">
-
-          <div
-            class="app-icon accent-cyan"
-            aria-hidden="true"
-          >
-            🟢
-          </div>
-
-          <div class="badges">
-
-            <span class="badge main">
-              育成
-            </span>
-
-            <span class="badge">
-              まりも
-            </span>
-
-          </div>
-
-        </div>
-
-        <h2 class="name">
-          Time Marimo
-        </h2>
-
-        <p class="desc">
-          時間経過とタップで少しずつ育つ、シンプルなブラウザまりも育成ゲーム。
-        </p>
-
-        <div class="card-foot">
-
-          <span>
-            のんびり育成
-          </span>
-
-          <span class="open">
-            開く ↗
-          </span>
-
-        </div>
-
-      </a>
-
-
-      <!-- 石ころ積む積む -->
-      <a
-        href="https://konadayuki358.github.io/ishikorotsumutsumu/"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="card"
-        data-category="クリック パズル"
-        aria-label="石ころ積む積むを開く"
+        data-category="パズル"
+        aria-label="ゆるっと2048を開く"
       >
 
         <div class="card-top">
@@ -1079,7 +874,7 @@
             class="app-icon accent-gold"
             aria-hidden="true"
           >
-            🧱
+            🔢
           </div>
 
           <div class="badges">
@@ -1089,7 +884,7 @@
             </span>
 
             <span class="badge">
-              積む
+              2048
             </span>
 
           </div>
@@ -1097,185 +892,17 @@
         </div>
 
         <h2 class="name">
-          石ころ積む積む
+          ゆるっと2048
         </h2>
 
         <p class="desc">
-          石を積んでハイスコア更新を目指す、シンプルなブラウザゲーム。
+          スマホやパソコンのブラウザで、のんびり遊べる2048風パズルゲーム。
         </p>
 
         <div class="card-foot">
 
           <span>
-            ハイスコア
-          </span>
-
-          <span class="open">
-            開く ↗
-          </span>
-
-        </div>
-
-      </a>
-
-
-      <!-- 足し算クリッカー -->
-      <a
-        href="https://konadayuki358.github.io/tashizan-clicker/"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="card"
-        data-category="クリック"
-        aria-label="足し算クリッカーを開く"
-      >
-
-        <div class="card-top">
-
-          <div
-            class="app-icon accent-red"
-            aria-hidden="true"
-          >
-            ➕
-          </div>
-
-          <div class="badges">
-
-            <span class="badge main">
-              クリック
-            </span>
-
-            <span class="badge">
-              計算
-            </span>
-
-          </div>
-
-        </div>
-
-        <h2 class="name">
-          足し算クリッカー
-        </h2>
-
-        <p class="desc">
-          足し算をして正しい答えを四択で選ぶ、テンポよく遊べるブラウザゲーム。
-        </p>
-
-        <div class="card-foot">
-
-          <span>
-            脳トレ
-          </span>
-
-          <span class="open">
-            開く ↗
-          </span>
-
-        </div>
-
-      </a>
-
-
-      <!-- 放置時計 -->
-      <a
-        href="https://konadayuki358.github.io/houchi-tokei/"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="card"
-        data-category="ツール 放置"
-        aria-label="放置時計を開く"
-      >
-
-        <div class="card-top">
-
-          <div
-            class="app-icon accent-blue"
-            aria-hidden="true"
-          >
-            ⏰
-          </div>
-
-          <div class="badges">
-
-            <span class="badge main">
-              ツール
-            </span>
-
-            <span class="badge">
-              放置
-            </span>
-
-          </div>
-
-        </div>
-
-        <h2 class="name">
-          放置時計
-        </h2>
-
-        <p class="desc">
-          画面を開いている間だけ、今回・今日・累計の放置時間を記録するブラウザツール。
-        </p>
-
-        <div class="card-foot">
-
-          <span>
-            時間記録
-          </span>
-
-          <span class="open">
-            開く ↗
-          </span>
-
-        </div>
-
-      </a>
-
-
-      <!-- 放置鉱石時計 -->
-      <a
-        href="https://konadayuki358.github.io/houchi-kouseki/"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="card"
-        data-category="放置"
-        aria-label="放置鉱石時計を開く"
-      >
-
-        <div class="card-top">
-
-          <div
-            class="app-icon accent-gray"
-            aria-hidden="true"
-          >
-            ⛏️
-          </div>
-
-          <div class="badges">
-
-            <span class="badge main">
-              放置
-            </span>
-
-            <span class="badge">
-              鉱石
-            </span>
-
-          </div>
-
-        </div>
-
-        <h2 class="name">
-          放置鉱石時計
-        </h2>
-
-        <p class="desc">
-          画面を開いている間だけ、鉱夫が自動で鉱石を掘ってくれるシンプルな放置ゲーム。
-        </p>
-
-        <div class="card-foot">
-
-          <span>
-            自動で掘る
+            定番パズル
           </span>
 
           <span class="open">
@@ -1343,14 +970,182 @@
       </a>
 
 
-      <!-- ゆるっと2048 -->
+      <!-- 放置鉱石時計 -->
       <a
-        href="https://konadayuki358.github.io/yurutto2048/"
+        href="https://konadayuki358.github.io/houchi-kouseki/"
         target="_blank"
         rel="noopener noreferrer"
         class="card"
-        data-category="パズル"
-        aria-label="ゆるっと2048を開く"
+        data-category="放置"
+        aria-label="放置鉱石時計を開く"
+      >
+
+        <div class="card-top">
+
+          <div
+            class="app-icon accent-gray"
+            aria-hidden="true"
+          >
+            ⛏️
+          </div>
+
+          <div class="badges">
+
+            <span class="badge main">
+              放置
+            </span>
+
+            <span class="badge">
+              鉱石
+            </span>
+
+          </div>
+
+        </div>
+
+        <h2 class="name">
+          放置鉱石時計
+        </h2>
+
+        <p class="desc">
+          画面を開いている間だけ、鉱夫が自動で鉱石を掘ってくれるシンプルな放置ゲーム。
+        </p>
+
+        <div class="card-foot">
+
+          <span>
+            自動で掘る
+          </span>
+
+          <span class="open">
+            開く ↗
+          </span>
+
+        </div>
+
+      </a>
+
+
+      <!-- 放置時計 -->
+      <a
+        href="https://konadayuki358.github.io/houchi-tokei/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="card"
+        data-category="ツール 放置"
+        aria-label="放置時計を開く"
+      >
+
+        <div class="card-top">
+
+          <div
+            class="app-icon accent-blue"
+            aria-hidden="true"
+          >
+            ⏰
+          </div>
+
+          <div class="badges">
+
+            <span class="badge main">
+              ツール
+            </span>
+
+            <span class="badge">
+              放置
+            </span>
+
+          </div>
+
+        </div>
+
+        <h2 class="name">
+          放置時計
+        </h2>
+
+        <p class="desc">
+          画面を開いている間だけ、今回・今日・累計の放置時間を記録するブラウザツール。
+        </p>
+
+        <div class="card-foot">
+
+          <span>
+            時間記録
+          </span>
+
+          <span class="open">
+            開く ↗
+          </span>
+
+        </div>
+
+      </a>
+
+
+      <!-- 足し算クリッカー -->
+      <a
+        href="https://konadayuki358.github.io/tashizan-clicker/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="card"
+        data-category="クリック"
+        aria-label="足し算クリッカーを開く"
+      >
+
+        <div class="card-top">
+
+          <div
+            class="app-icon accent-red"
+            aria-hidden="true"
+          >
+            ➕
+          </div>
+
+          <div class="badges">
+
+            <span class="badge main">
+              クリック
+            </span>
+
+            <span class="badge">
+              計算
+            </span>
+
+          </div>
+
+        </div>
+
+        <h2 class="name">
+          足し算クリッカー
+        </h2>
+
+        <p class="desc">
+          足し算をして正しい答えを四択で選ぶ、テンポよく遊べるブラウザゲーム。
+        </p>
+
+        <div class="card-foot">
+
+          <span>
+            脳トレ
+          </span>
+
+          <span class="open">
+            開く ↗
+          </span>
+
+        </div>
+
+      </a>
+
+
+      <!-- 石ころ積む積む -->
+      <a
+        href="https://konadayuki358.github.io/ishikorotsumutsumu/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="card"
+        data-category="クリック パズル"
+        aria-label="石ころ積む積むを開く"
       >
 
         <div class="card-top">
@@ -1359,7 +1154,7 @@
             class="app-icon accent-gold"
             aria-hidden="true"
           >
-            🔢
+            🧱
           </div>
 
           <div class="badges">
@@ -1369,7 +1164,7 @@
             </span>
 
             <span class="badge">
-              2048
+              積む
             </span>
 
           </div>
@@ -1377,17 +1172,241 @@
         </div>
 
         <h2 class="name">
-          ゆるっと2048
+          石ころ積む積む
         </h2>
 
         <p class="desc">
-          スマホやパソコンのブラウザで、のんびり遊べる2048風パズルゲーム。
+          石を積んでハイスコア更新を目指す、シンプルなブラウザゲーム。
         </p>
 
         <div class="card-foot">
 
           <span>
-            定番パズル
+            ハイスコア
+          </span>
+
+          <span class="open">
+            開く ↗
+          </span>
+
+        </div>
+
+      </a>
+
+
+      <!-- Time Marimo -->
+      <a
+        href="https://konadayuki358.github.io/time-marimo/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="card"
+        data-category="育成"
+        aria-label="Time Marimoを開く"
+      >
+
+        <div class="card-top">
+
+          <div
+            class="app-icon accent-cyan"
+            aria-hidden="true"
+          >
+            🟢
+          </div>
+
+          <div class="badges">
+
+            <span class="badge main">
+              育成
+            </span>
+
+            <span class="badge">
+              まりも
+            </span>
+
+          </div>
+
+        </div>
+
+        <h2 class="name">
+          Time Marimo
+        </h2>
+
+        <p class="desc">
+          時間経過とタップで少しずつ育つ、シンプルなブラウザまりも育成ゲーム。
+        </p>
+
+        <div class="card-foot">
+
+          <span>
+            のんびり育成
+          </span>
+
+          <span class="open">
+            開く ↗
+          </span>
+
+        </div>
+
+      </a>
+
+
+      <!-- Void Punch RPG -->
+      <a
+        href="https://konadayuki358.github.io/VoidPunchRPG/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="card"
+        data-category="RPG"
+        aria-label="Void Punch RPGを開く"
+      >
+
+        <div class="card-top">
+
+          <div
+            class="app-icon accent-purple"
+            aria-hidden="true"
+          >
+            👊
+          </div>
+
+          <div class="badges">
+
+            <span class="badge main">
+              RPG
+            </span>
+
+            <span class="badge">
+              テキスト
+            </span>
+
+          </div>
+
+        </div>
+
+        <h2 class="name">
+          Void Punch RPG
+        </h2>
+
+        <p class="desc">
+          圧倒的な強さで虚無を体験するテキストRPG。最強主人公で突き進める。
+        </p>
+
+        <div class="card-foot">
+
+          <span>
+            虚無RPG
+          </span>
+
+          <span class="open">
+            開く ↗
+          </span>
+
+        </div>
+
+      </a>
+
+
+      <!-- 岩砕き -->
+      <a
+        href="https://konadayuki358.github.io/iwakudaki/game.html"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="card"
+        data-category="クリック"
+        aria-label="岩砕きを開く"
+      >
+
+        <div class="card-top">
+
+          <div
+            class="app-icon accent-orange"
+            aria-hidden="true"
+          >
+            🪨
+          </div>
+
+          <div class="badges">
+
+            <span class="badge main">
+              クリック
+            </span>
+
+            <span class="badge">
+              爽快
+            </span>
+
+          </div>
+
+        </div>
+
+        <h2 class="name">
+          岩砕き
+        </h2>
+
+        <p class="desc">
+          クリックで岩を砕くシンプル快感ゲーム。テンポよく遊べる作品。
+        </p>
+
+        <div class="card-foot">
+
+          <span>
+            すぐ遊べる
+          </span>
+
+          <span class="open">
+            開く ↗
+          </span>
+
+        </div>
+
+      </a>
+
+
+      <!-- マイクラデータパック -->
+      <a
+        href="https://konadayuki358.github.io/minecraft-datapacks/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="card"
+        data-category="配布"
+        aria-label="マイクラデータパック配布ページを開く"
+      >
+
+        <div class="card-top">
+
+          <div
+            class="app-icon accent-green"
+            aria-hidden="true"
+          >
+            ⛏️
+          </div>
+
+          <div class="badges">
+
+            <span class="badge main">
+              配布
+            </span>
+
+            <span class="badge">
+              マイクラ
+            </span>
+
+          </div>
+
+        </div>
+
+        <h2 class="name">
+          マイクラデータパック配布ページ
+        </h2>
+
+        <p class="desc">
+          Minecraft Java Edition用のデータパックを配布しているページ。
+        </p>
+
+        <div class="card-foot">
+
+          <span>
+            データ配布
           </span>
 
           <span class="open">
@@ -1424,7 +1443,7 @@
 
     const buttons =
       document.querySelectorAll(
-        '.filter-btn'
+        '[data-filter]'
       );
 
     const cards =
@@ -1482,6 +1501,26 @@
         }
       );
 
+    });
+
+    const worksGrid = document.getElementById('worksGrid');
+    const newestFirst = Array.from(cards);
+    const sortButtons = document.querySelectorAll('[data-sort]');
+
+    sortButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        const ordered = button.dataset.sort === 'oldest'
+          ? [...newestFirst].reverse()
+          : newestFirst;
+
+        worksGrid.append(...ordered);
+
+        sortButtons.forEach(option => {
+          const selected = option === button;
+          option.classList.toggle('active', selected);
+          option.setAttribute('aria-pressed', String(selected));
+        });
+      });
     });
 
   </script>
